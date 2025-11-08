@@ -1,2 +1,5 @@
-# random-fact-2025-11-08T06-22-23.295Z-340random-fact-2025-11-08T06-22-23.295Z-340
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+The second best selling game of all time is Jenga. Jenga is a Swahili word, meaning "to build."
+
+*Generated on 2025-11-08T06:22:24.634Z*
